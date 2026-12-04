@@ -1,0 +1,7 @@
+Ciao!
+
+Questo file di testo è stato creato da Claude il 4 dicembre 2026
+come prova di scrittura nel repository PROVA.
+
+Curiosità del giorno: il primo commit della storia di Git è stato fatto
+da Linus Torvalds il 7 aprile 2005, e Git si è "auto-ospitato" già dal giorno dopo.
